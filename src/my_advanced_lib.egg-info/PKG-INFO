@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: my_advanced_lib
+Version: 0.1.0
+Summary: Advanced Python library with decorators and generators
+Author: Parthiban
+Requires-Python: >=3.10

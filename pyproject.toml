@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "my_advanced_lib"
+version = "0.1.0"
+description = "Advanced Python library with decorators and generators"
+authors = [{ name="Parthiban" }]
+requires-python = ">=3.10"
